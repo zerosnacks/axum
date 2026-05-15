@@ -23,6 +23,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 *No changes since alpha.1*
 
+## [0.5.2](https://github.com/tokio-rs/axum/compare/axum-macros-v0.5.1...axum-macros-v0.5.2) - 2026-05-15
+
+### Added
+
+- add `#[diagnostic::on_unimplemented]` to `IntoResponse` and `IntoResponseParts` ([#3723](https://github.com/tokio-rs/axum/pull/3723))
+
+### Other
+
+- fix typos ([#3758](https://github.com/tokio-rs/axum/pull/3758))
+- use a more recent nightly for axum-macros tests
+- Merge branch 'v0.8.x' into yanns/v0.8.9
+
 ## full changelog
 
 - **breaking:** Update code generation for axum-core 0.5.0
